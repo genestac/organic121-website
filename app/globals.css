@@ -1,0 +1,27 @@
+@import "@fontsource-variable/bricolage-grotesque";
+@import "@fontsource-variable/inter";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+body { @apply bg-white font-sans text-ink antialiased; overflow-x: clip; }
+section[id] { scroll-margin-top: 24px; }
+::selection { background: #f0cf6a; color: #0a331a; }
+
+@layer components {
+  .font-display-tight { @apply font-display font-bold tracking-[-0.035em] leading-[0.95]; }
+  .text-gold-grad { background: linear-gradient(180deg, #f0cf6a 0%, #d9a521 55%, #b8860b 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .eyebrow { @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em]; }
+  .btn-gold { @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold-400 px-6 py-3.5 text-sm font-semibold text-forest-950 transition duration-300 hover:bg-gold-300 hover:shadow-[0_10px_40px_-8px_rgba(232,189,69,.7)]; }
+  .btn-green { @apply inline-flex items-center justify-center gap-2 rounded-full bg-forest-700 px-6 py-3.5 text-sm font-semibold text-white transition duration-300 hover:bg-forest-600 hover:shadow-[0_12px_32px_-10px_rgba(27,94,47,.7)]; }
+  .btn-ghost { @apply inline-flex items-center justify-center gap-2 rounded-full border border-forest-900/20 px-6 py-3.5 text-sm font-semibold text-forest-900 transition duration-300 hover:border-forest-700 hover:bg-forest-700/5; }
+  .glass { @apply border border-forest-900/10 bg-white/75 shadow-[0_10px_30px_-14px_rgba(15,66,34,.25)] backdrop-blur-xl; }
+  .field-d { @apply w-full rounded-xl border border-forest-900/15 bg-white px-4 py-3.5 text-sm text-ink outline-none transition placeholder:text-ink/35 focus:border-forest-600 focus:ring-4 focus:ring-forest-600/15; }
+}
+
+:focus-visible { outline: 2px solid #e8bd45; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .animate-marquee { animation: none; } }
